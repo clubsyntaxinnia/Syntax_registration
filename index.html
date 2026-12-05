@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>SYNTAX_ Registration</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="brand">SYNTAX<span>_</span></div>
+  <span>Free live session · Dec 12, 2026</span>
+</header>
+
+<div class="wrap" id="errview" hidden>
+  <p class="errcode" id="errcode">404</p>
+  <h1>UH OH!</h1>
+  <div class="term" aria-label="Error log">
+    <p><span class="p">$</span> open this-page</p>
+    <p class="e" id="errline">Error 404: module not found</p>
+    <p><span class="p">$</span> <span class="cur"></span></p>
+  </div>
+  <p class="lede" id="errwhy">Something went wrong. Please reload and try again.</p>
+  <div><a class="btn" id="errback" href="#register">Reload</a></div>
+</div>
+
+<div class="wrap" id="app">
+  <header>
+    <h1>CODE IS EVOLVING, are you?</h1>
+    <span class="free">Free live session</span>
+    <p class="lede">Becoming a 10x developer in the era of AI and agentic automation. A practical, beginner-friendly session with Shardul Jadhav, GenAI Developer and Multi-Agent AI Architect from Pune, India.</p>
+  </header>
+
+  <div class="reg-grid" id="reg">
+  <section>
+    <h2>Save your spot</h2>
+    <form id="form" novalidate>
+      <p class="facts"><span><b>Sat, Dec 12</b></span><span>3:00 PM UTC</span><span>Online, live</span><span><b>Free</b></span></p>
+      <div class="field"><label for="name">Full name</label><input id="name" type="text" autocomplete="name" required maxlength="120"></div>
+      <div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="email" required maxlength="200"></div>
+      <fieldset>
+        <legend>Where are you with AI and coding?</legend>
+        <label class="radio"><input type="radio" name="level" value="Beginner" checked> Beginner</label>
+        <label class="radio"><input type="radio" name="level" value="Aspiring developer"> Aspiring developer</label>
+        <label class="radio"><input type="radio" name="level" value="Already experimenting with AI"> Already experimenting with AI</label>
+      </fieldset>
+      <div class="field"><label for="linkedin">LinkedIn profile <span class="opt">(optional, for the competition)</span></label><input id="linkedin" type="text" maxlength="200" placeholder="linkedin.com/in/yourname"><p class="hint">The LinkedIn competition is free to enter. Details are shared at the event.</p></div>
+      <div class="field"><label for="question">A question for the Q&amp;A <span class="opt">(optional)</span></label><textarea id="question" maxlength="500"></textarea></div>
+      <button id="submit" type="submit">Register for free</button>
+      <p class="hint">No payment needed. Joining details are emailed before December 12.</p>
+      <p id="msg" class="msg" role="status"></p>
+    </form>
+    <div id="done" class="done" hidden>
+      <h2>You are registered</h2>
+      <p id="doneText"></p>
+      <p class="note">Joining details will be sent to your email before December 12.</p>
+    </div>
+  </section>
+
+  <aside class="info">
+    <dl class="spec">
+      <div><dt>Date</dt><dd>Saturday, December 12, 2026</dd></div>
+      <div><dt>Time</dt><dd>3:00 PM UTC · 8:30 PM IST · 10:00 AM EST<small id="local"></small></dd></div>
+      <div><dt>Format</dt><dd>Online. Live presentation and Q&amp;A</dd></div>
+      <div><dt>Speaker</dt><dd>Shardul Jadhav<small>GenAI Developer, Pune, India</small></dd></div>
+      <div><dt>Cost</dt><dd>Free</dd></div>
+    </dl>
+    <section>
+      <h2>What you will learn</h2>
+      <ul class="learn">
+        <li>AI-assisted coding and modern development tools</li>
+        <li>Vibe coding and prompt engineering</li>
+        <li>AI tools for automating everyday tasks and workflows</li>
+        <li>Multi-agent systems and intelligent automation</li>
+        <li>Debugging with AI and solving problems faster</li>
+        <li>Building fast without losing sight of what you are creating</li>
+      </ul>
+    </section>
+    <section class="comp">
+      <h2>LinkedIn competition</h2>
+      <p>Free to enter. No purchase or payment needed. Post about the session on LinkedIn for a chance to win a special prize.</p>
+    </section>
+  </aside>
+  </div>
+</div>
+
+<footer class="site-foot">
+  <span>© 2026 SYNTAX_. All rights reserved.</span>
+  <span>Stay curious, keep building.</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
